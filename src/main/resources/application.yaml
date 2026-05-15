@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: inerrit
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/inerrit
+    username: postgres
+    password: Singhh@@006
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+server:
+  port: 8080
+
+jwt.secret: bXktc2VjcmV0LWtleS0xMjM0NTY3ODkwMTIzNDU2Nzg5MA==
